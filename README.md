@@ -50,7 +50,7 @@ It is **behavioral**, not just pattern-based.
 ### Build from Source
 
 ```bash
-git clone https://github.com/CODESHUB-O/ai-guard.git
+git clone https://github.com/futureaihub/ai-guard.git
 cd ai-guard
 cargo build --release
 ```
